@@ -1,16 +1,58 @@
 [
   {
-    "id": "6232b3e71f3d",
-    "titre": "Technicien Informatique H/F",
-    "entreprise": "handicall",
-    "lieu": "Lyon 7e, ARA, France",
-    "source": "Indeed",
-    "date_publication": "2026-11-30",
-    "url": "https://fr.indeed.com/viewjob?jk=db05c02a7dcec81c",
-    "description": "**Description de l’offre d’emploi**\n-----------------------------------\n\nCréée en 2004, Handicall est aujourd’hui le 1er outsourceur entreprise adaptée et dans le\n\ntop 5 des centres d’appels dont la production est réalisée uniquement en France. \nNous proposons aux entreprises des solutions d’externalisation de la relation client, basées\n\nsur le partage de valeurs humaines en intégrant des personnes en situation de handicap. \n \n**Vos missions :**\n\n* Participer à la continuité de service proactive des systèmes d’information en production sur les aspects infrastructure, systèmes et réseaux\n* Recueillir les besoins des utilisateurs (employés, clients, utilisateurs finaux et parties prenantes concernées) via la création de tickets informatiques\n* Diagnostiquer à distance ou à proximité des utilisateurs les dysfonctionnements informatiques (matériel ou logiciel)\n* Effectuer des recommandations et déclencher les actions ad hoc pour la résolution rapide des problèmes\n* Guider l’utilisateur ou prendre le contrôle du système informatique pour résoudre les incidents et anomalies de fonctionnement\n* Suivre le traitement des demandes d’utilisateurs via le logiciel de suivi des tickets\n* Installer et mettre en service les nouveaux équipements informatiques\n* Configurer le poste de travail en fonction des besoins des utilisateurs\n* Assurer un reporting auprès de sa Direction sur l'activité support et proposer des améliorations\n\n**Profil recherché**\n--------------------\n\n**Votre profil :**\n\n…",
-    "score": 65,
+    "id": "4faf335654d6",
+    "titre": "Administrateur(rice) systèmes F/H",
+    "entreprise": "Atos",
+    "lieu": "Lyon",
+    "source": "Welcome to the Jungle",
+    "date_publication": "2026-12-04",
+    "url": "https://www.welcometothejungle.com/fr/companies/atos/jobs/administrateur-rice-systemes-f-h_lyon",
+    "description": "Rejoignez Atos, un leader mondial de la transformation numérique. En tant qu'administrateur systèmes et réseaux, vous participerez au maintien en condition opérationnelle des infrastructures et contribuerez à leur évolution. Vous bénéficierez d'un environnement de travail stimulant, de nombreuses opportunités de formation et d'un accompagnement de proximité.\n Description du profil :\n\n Ce poste est fait pour vous si \n Vous préparez un diplôme de niveau Bac+4 ou BAc+5 en informatique, systèmes et réseaux en alternance.\n Vous avez des bases en réseaux et en systèmes Windows et Linux, acquises en formation, en stage ou dans le cadre de projets personnels. Une première expérience en support ou en helpdesk est un plus.\n Curieux(se) et rigoureux(se), vous aimez comprendre l'origine d'un problème et trouver des solutions. Vous savez vous organiser, poser les bonnes questions et rendre compte de votre travail.\n Doté(e) d'un bon relationnel et d'un vrai sens du service, vous savez communiquer clairement avec les utilisateurs comme avec vos collègues, et vous gardez à l'esprit la réussite collective.\n  \n  \n Les + chez Atos Jusqu’à 3 jours de télétravail \n Tickets restaurant (10€, prise en charge 60%)\n Evénements d'intégration et autres événements internes (à selon les périmètres/sites)\n Congés disponibles dès votre arrivée \n Programme de cooptation jusqu’à 2750 € \n Accès aux activités sociales et culturelles\n Aide à la mobilité durable (vélo et covoiturage)\n Double label Happy Index Tra…",
+    "score": 80,
     "tags": [
       "Linux",
+      "Réseau",
+      "Lyon",
+      "24 mois",
+      "Nouveau"
+    ]
+  },
+  {
+    "id": "850720690b61",
+    "titre": "Administrateur·rice Systèmes H/F",
+    "entreprise": "ATOS FRANCE",
+    "lieu": "69001 Lyon",
+    "source": "La Bonne Alternance",
+    "date_publication": "2026-12-04",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86206631.html",
+    "description": "Le poste en quelques mots \nVous préparez un diplôme en informatique et souhaitez vous former sur le terrain, au sein d'une équipe d'experts qui vous accompagne au quotidien ? \nEn rejoignant notre équipe d'administrateurs systèmes et réseaux, vous participerez au maintien en condition opérationnelle des infrastructures, des outils et des usages d'un client lyonnais que nous accompagnons depuis 2015. Vous contribuerez aussi à leur évolution. \nVos missions à nos côtés \n* Prendre en charge les demandes et les incidents de niveau 1 et 2 (qualification, diagnostic, résolution ou escalade) \n* Assurer le suivi des tickets et la communication avec les utilisateurs \n* Participer à la supervision des infrastructures et au traitement des alertes \n* Contribuer aux changements planifiés (mises à jour, configurations, interventions) \n* Participer aux projets d'évolution : tests, POC, déploiements \n* Rédiger et mettre à jour la documentation technique et les procédures \n* Contribuer à l'automatisation de tâches récurrentes \nEnvironnement technique \n* Infrastructures : LAN, WAN \n* Environnement : Wi-Fi, VPN \n* Équipements : routeurs Cisco Meraki, switchs, pare-feu, proxy \n* Systèmes : Windows, Linux \n* Outils de supervision : Centreon, SolarWinds\nCe poste est fait pour vous si \nVous préparez un diplôme de niveau Bac +4 ou Bac +5 en informatique, systèmes et réseaux en alternance. \nVous avez des bases en réseaux et en systèmes Windows et Linux, acquises en formation, en stage ou dans le cadre …",
+    "score": 80,
+    "tags": [
+      "Linux",
+      "Firewall",
+      "Cisco",
+      "Réseau",
+      "Lyon",
+      "24 mois",
+      "Nouveau"
+    ]
+  },
+  {
+    "id": "e5c320bbe2a5",
+    "titre": "Alternance DevOps – Ingénierie & Automatisation",
+    "entreprise": "Enterprise Professional Services, Inc.",
+    "lieu": "Lyon, ARA, France",
+    "source": "Indeed",
+    "date_publication": "2026-12-04",
+    "url": "https://fr.indeed.com/viewjob?jk=282b388b72466ec0",
+    "description": "À l’EPSI, l’alternance est bien plus qu’un rythme d’études : c’est une expérience concrète pour apprendre, gagner en expertise et accélérer son insertion dans les métiers du numérique.\n\n**Découvrez un panel d’offres d’alternance proposées par notre réseau d’entreprises partenaires partout en France,** dans des domaines variés : développement, cybersécurité, cloud, DevOps,, systèmes et réseaux ou transformation digitale. Une fois votre candidature déposée, notre service vous recontactera dans les plus brefs délais afin d’échanger sur votre projet et la suite du processus.\n\n**Vous ne trouvez pas encore l’offre qui vous correspond ?**\n \nDéposez votre candidature spontanée : les équipes Relations Entreprises de l’EPSI étudieront votre profil et vous recontacteront afin de vous accompagner vers d’autres opportunités adaptées à votre projet professionnel.\n\n \n\n**À propos de cette offre**\n---------------------------\n\n### **L'entreprise**\n\n* Rejoignez une équipe passionnée d’innovation, impliquée dans les solutions SaaS évolutives.\n* L’environnement est axé sur l’automatisation, la stabilité et la rapidité de déploiement.\n* Spécialistes du DevOps investis dans le partage des connaissances.\n\n### **Vos missions**\n\n* Prenez part à la création et l’évolution d’applications (back-end, services, APIs).\n* Intervenez sur l’automatisation des processus de déploiement grâce à des pipelines CI/CD.\n* Utilisez Docker pour la conteneurisation et participez à l’orchestration des environnements appli…",
+    "score": 75,
+    "tags": [
+      "Cloud",
+      "DevOps",
+      "Docker",
+      "CI/CD",
+      "Cybersécurité",
       "Réseau",
       "Lyon",
       "Nouveau"
